@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Environment
+.env
+.env.*
+
+# Reports (optional: remove if you want to track generated PDFs)
+# reports/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store

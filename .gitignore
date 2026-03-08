@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+*.swp
+*~
+
+# Logs
+*.log
+*.log.*
+
+# Markdown (only README.md is committed)
+*.md
+!README.md
+!**/README.md

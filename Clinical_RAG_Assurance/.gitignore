@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+
+# Environment
+.env
+
+# Data
+data/vector_store/
+data/chunks.pkl
+# Allow PDFs for testing
+!data/raw_pdfs/*.pdf
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
