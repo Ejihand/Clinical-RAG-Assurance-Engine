@@ -13,8 +13,8 @@ A portfolio of projects demonstrating clinical AI development, RAG system assura
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/Clinical_AI_Portfolio.git
-   cd Clinical_AI_Portfolio
+   git clone https://github.com/Ejihand/Clinical-RAG-Assurance-Engine.git
+   cd Clinical-RAG-Assurance-Engine
    ```
 
 2. **Run the RAG system (Clinical_RAG_Assurance)**
